@@ -18,35 +18,7 @@ Afficher tous les utilisateurs (printAllUsers)
 
 Gestion des exceptions pour les cas invalides (dates, balance insuffisante, room indisponible, etc.)
 
-hotel-reservation-system
-├── src
-│   ├── main
-│   │   └── java
-│   │       └── ma
-│   │           └── skypay
-│   │               └── reservation
-│   │                   ├── enums
-│   │                   │   └── RoomType.java
-│   │                   ├── exception
-│   │                   │   ├── InvalidDateException.java
-│   │                   │   ├── InsufficientBalanceException.java
-│   │                   │   ├── RoomNotAvailableException.java
-│   │                   │   ├── RoomAlreadyExistException.java
-│   │                   │   └── UserAlreadyExistException.java
-│   │                   ├── model
-│   │                   │   ├── Booking.java
-│   │                   │   ├── Room.java
-│   │                   │   └── Users.java
-│   │                   └── service
-│   │                       └── Service.java
-│   └── test
-│       └── java
-│           └── ma
-│               └── skypay
-│                   └── reservation
-│                       └── ServiceTest.java
-├── pom.xml
-└── README.md
+
 
 # Installation et Exécution
 
